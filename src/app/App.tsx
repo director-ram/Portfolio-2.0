@@ -14,6 +14,7 @@ import PdfProject from './components/figma/Pdfmaker-project.png';
 import aiProject from './components/figma/AI-chatbot-project.png';
 import lovechat from './components/figma/LOVE-chat.png'
 import votingsystem from './components/figma/online-voting.png';
+import birthdaywish from './components/figma/BirthDayBash.png';
 // function TypingText({
 //   text,
 //   className,
@@ -142,6 +143,14 @@ export default function App() {
       liveUrl: 'https://v0-real-time-chat-application-beige.vercel.app/',
       codeUrl: 'https://github.com/director-ram/private-chat-app.git',
       technologies: ['Next.js', 'React', 'Tailwind CSS', 'Lucide React', 'v0.dev'],
+    },
+    {
+      title: 'BIRTHDAY WISH',
+      description: 'PartyPop is a fun and interactive web application that allows users to create personalized digital birthday cards by choosing a theme, adding the recipient’s name, writing a custom message, and sharing the card through a unique link. The website features a colorful Y2K-inspired design with live card previews and engaging animations.',
+      image: birthdaywish,
+      liveUrl: 'https://party-pop-cards.lovable.app/',
+      codeUrl: 'https://github.com/khemasai/BirthdayWish.git',
+      technologies: ['React','TypeScript', 'Tailwind CSS', 'Lucide React', 'Lovable'],
     },
   ];
 
