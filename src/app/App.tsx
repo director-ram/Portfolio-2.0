@@ -112,14 +112,14 @@ export default function App() {
       codeUrl: 'https://github.com/director-ram/quick-qr-decode.git',
       technologies: ['React + TypeScript', 'Node.js', 'PostgreSQL', 'Firebase'],
     },
-    {
-      title: 'PDF MAKER',
-      description: 'A responsive web application that allows users to upload images (JPG, PNG, GIF, etc.), edit and reorder them, and instantly convert them into a high-quality PDF document — all within the browser. Built with performance and ease-of-use in mind, this tool showcases modern frontend techniques for file processing and browser-based conversion.',
-      image: PdfProject,
-      liveUrl: 'https://hemasaipdfmaker.vercel.app/',
-      codeUrl: 'https://github.com/director-ram/image-to-pdf-generator.git',
-      technologies: ['TypeScript', 'Next.js', 'WebSocket', 'HTML5', 'Tailwind CSS'],
-    },
+    // {
+    //   title: 'PDF MAKER',
+    //   description: 'A responsive web application that allows users to upload images (JPG, PNG, GIF, etc.), edit and reorder them, and instantly convert them into a high-quality PDF document — all within the browser. Built with performance and ease-of-use in mind, this tool showcases modern frontend techniques for file processing and browser-based conversion.',
+    //   image: PdfProject,
+    //   liveUrl: 'https://hemasaipdfmaker.vercel.app/',
+    //   codeUrl: 'https://github.com/director-ram/image-to-pdf-generator.git',
+    //   technologies: ['TypeScript', 'Next.js', 'WebSocket', 'HTML5', 'Tailwind CSS'],
+    // },
     {
       title: 'SubjectChat-AI Tutor',
       description: 'SubjectChat is a full-stack, privacy-focused AI tutor that delivers subject-specific teaching through conversation. Features include next-question recommendations, subject-wise persistent history, and a feedback loop to evaluate and refine responses. The project demonstrates authentication, database modeling, LLM integration, and production-style orchestration via Docker Compose',
@@ -136,22 +136,22 @@ export default function App() {
       codeUrl: 'https://github.com/director-ram/Online-Voting.git',
       technologies: ['React', 'Three.js', 'Flask', 'PostgreSQL', 'JWT'],
     },
-    {
-      title: 'LOVE CHAT - REAL-TIME APP',
-      description: 'A romantic-themed real-time chat application featuring a private channel system. Users can host or join unique channels with usernames, share messages, emojis, and GIFs in a beautifully designed interface with soft gradients and heart animations. Built with a focus on seamless user experience across devices.',
-      image: lovechat,
-      liveUrl: 'https://v0-real-time-chat-application-beige.vercel.app/',
-      codeUrl: 'https://github.com/director-ram/private-chat-app.git',
-      technologies: ['Next.js', 'React', 'Tailwind CSS', 'Lucide React', 'v0.dev'],
-    },
-    {
-      title: 'BIRTHDAY WISH',
-      description: 'PartyPop is a fun and interactive web application that allows users to create personalized digital birthday cards by choosing a theme, adding the recipient’s name, writing a custom message, and sharing the card through a unique link. The website features a colorful Y2K-inspired design with live card previews and engaging animations.',
-      image: birthdaywish,
-      liveUrl: 'https://party-pop-cards.lovable.app/',
-      codeUrl: 'https://github.com/khemasai/BirthdayWish.git',
-      technologies: ['React','TypeScript', 'Tailwind CSS', 'Lucide React', 'Lovable'],
-    },
+    // {
+    //   title: 'LOVE CHAT - REAL-TIME APP',
+    //   description: 'A romantic-themed real-time chat application featuring a private channel system. Users can host or join unique channels with usernames, share messages, emojis, and GIFs in a beautifully designed interface with soft gradients and heart animations. Built with a focus on seamless user experience across devices.',
+    //   image: lovechat,
+    //   liveUrl: 'https://v0-real-time-chat-application-beige.vercel.app/',
+    //   codeUrl: 'https://github.com/director-ram/private-chat-app.git',
+    //   technologies: ['Next.js', 'React', 'Tailwind CSS', 'Lucide React', 'v0.dev'],
+    // },
+    // {
+    //   title: 'BIRTHDAY WISH',
+    //   description: 'PartyPop is a fun and interactive web application that allows users to create personalized digital birthday cards by choosing a theme, adding the recipient’s name, writing a custom message, and sharing the card through a unique link. The website features a colorful Y2K-inspired design with live card previews and engaging animations.',
+    //   image: birthdaywish,
+    //   liveUrl: 'https://party-pop-cards.lovable.app/',
+    //   codeUrl: 'https://github.com/khemasai/BirthdayWish.git',
+    //   technologies: ['React','TypeScript', 'Tailwind CSS', 'Lucide React', 'Lovable'],
+    // },
   ];
 
   const skillCategories = [
