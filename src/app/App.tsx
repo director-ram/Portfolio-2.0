@@ -1,6 +1,8 @@
 import { useRef, useState } from 'react';
 import { motion, useInView } from 'motion/react';
-import { Code, Palette, Smartphone, Database, Mail, Github, Linkedin, MessageCircle, FileText } from 'lucide-react';
+// import { Code, Palette, Smartphone, Database, Mail, Github, Linkedin, MessageCircle, FileText,P } from 'lucide-react';
+import { Palette, Database, Mail, Github, Linkedin, MessageCircle, FileText,Server } from 'lucide-react';
+import {SiHtml5,SiPython} from 'react-icons/si';
 import { Background3D } from './components/Background3D';
 import { Navigation } from './components/Navigation';
 import { ProjectCard } from './components/ProjectCard';
@@ -10,11 +12,11 @@ import { resumeConfig } from './resume';
 import { ImageWithFallback } from './components/figma/ImageWithFallback';
 import profile from './components/figma/profile-pic.jpg';
 import qrScanner from './components/figma/QRScanner-project.png';
-import PdfProject from './components/figma/Pdfmaker-project.png';
+// import PdfProject from './components/figma/Pdfmaker-project.png';
 import aiProject from './components/figma/AI-chatbot-project.png';
-import lovechat from './components/figma/LOVE-chat.png'
+// import lovechat from './components/figma/LOVE-chat.png'
 import votingsystem from './components/figma/online-voting.png';
-import birthdaywish from './components/figma/BirthDayBash.png';
+// import birthdaywish from './components/figma/BirthDayBash.png';
 // function TypingText({
 //   text,
 //   className,
@@ -156,20 +158,31 @@ export default function App() {
 
   const skillCategories = [
     {
-      icon: Code,
+      icon: SiHtml5,
       title: 'Frontend',
-      skills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'JavaScript'],
+      skills: ['HTML','CSS','Bootstrap',],
+    },
+    {
+      icon: SiPython,
+      title: 'Programming Languages',
+      skills: ['JavaScript','React','python'],
+    },
+    {
+      icon: Server,
+      title: 'Backend',
+      skills: ['Django','Flask',],
+
     },
     {
       icon: Database,
-      title: 'Backend',
-      skills: ['Node.js', 'PostgreSQL', 'MongoDB', 'REST APIs', 'Golang'],
+      title: 'Database',
+      skills: ['MongoDB','MySQL'],
     },
-    {
-      icon: Smartphone,
-      title: 'Mobile',
-      skills: ['React Native', 'iOS & Android', 'Expo', 'Native APIs', 'Flutter'],
-    },
+    // {
+    //   icon: Smartphone,
+    //   title: 'Mobile',
+    //   skills: ['React Native', 'iOS & Android', 'Expo', 'Native APIs', 'Flutter'],
+    // },
     {
       icon: Palette,
       title: 'Design',
